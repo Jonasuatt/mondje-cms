@@ -450,7 +450,7 @@ window.MONDJE_EN = {
 "En cours, prêt, prévenir le client, rendre l’objet seulement s’il est payé.": "In progress, ready, notify the customer, hand the item back only if paid.",
 "En espèces, saisis ce que le client t’a tendu : l’application calcule la monnaie.": "For cash, enter what the customer handed you: the application calculates the change.",
 "En fin de journée, « Déclarer des invendus » : écris ce qu’il reste de pain non vendu. Ces produits sortent du stock comme invendus, avec ton nom : le propriétaire voit ce qui a été fabriqué, vendu et jeté.": "At the end of the day, “Declare unsold items”: write how much unsold bread is left. These products leave the stock as unsold, in your name: the owner sees what was made, sold and thrown away.",
-"En français, sur Android": "In French and English, on Android",
+"En français et en anglais, sur Android": "In French and English, on Android",
 "En plus des personnes qui m’en ont parlé, j’ai pris le temps d’observer et de poser des questions à ceux qui travaillent dans ces métiers. Leurs réponses ont guidé ce que l’application devait faire.": "Besides the people who talked to me about it, I took the time to observe and ask questions of those who work in these trades. Their answers guided what the app had to do.",
 "En rayon": "On the shelf",
 "En rupture": "Out of stock",
