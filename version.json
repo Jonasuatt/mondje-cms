@@ -1,9 +1,9 @@
 {
-  "versionCode": 117,
-  "versionName": "1.0.107",
-  "date": "27/11/2026",
+  "versionCode": 118,
+  "versionName": "1.0.108",
+  "date": "30/11/2026",
   "androidMin": "7",
-  "tailleMo": 81,
-  "sha256": "b7f2387bf942229353f888bb76eb3c1c6d9b4f4217d0623f36562cee81c51c64",
+  "tailleMo": 80,
+  "sha256": "d111c6519e666894edf8ad44c006299cd1dbbba337439a4e74baa8ac372b5dd4",
   "apk": "https://github.com/Jonasuatt/mondje-cms/releases/latest/download/Mon-Dje.apk"
 }
