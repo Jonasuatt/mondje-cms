@@ -1840,6 +1840,206 @@
    "description": "Quand vous mettez votre propre argent dans le commerce, touchez « Déplacer de l'argent ».",
    "video": "v/f625.mp4",
    "affiche": "v/f625.webp"
+  },
+  {
+   "n": 701,
+   "role": "Détail · Le personnel",
+   "titre": "Le personnel : créer un compte",
+   "description": "Sur le tableau de bord, touchez « Personnel ».",
+   "video": "v/f701.mp4",
+   "affiche": "v/f701.webp"
+  },
+  {
+   "n": 702,
+   "role": "Détail · Le personnel",
+   "titre": "Le personnel : donner les identifiants",
+   "description": "Après la création, l’écran « Compte créé » affiche le code du commerce, le numéro d’employé et le code secret.",
+   "video": "v/f702.mp4",
+   "affiche": "v/f702.webp"
+  },
+  {
+   "n": 703,
+   "role": "Détail · Le personnel",
+   "titre": "Le personnel : le ménage, le gardien et les autres fonctions",
+   "description": "Pour une personne qui ne vend pas et n’encaisse pas, choisissez le rôle « Autre ».",
+   "video": "v/f703.mp4",
+   "affiche": "v/f703.webp"
+  },
+  {
+   "n": 704,
+   "role": "Détail · Le personnel",
+   "titre": "Le personnel : changer les rôles ou le point de vente",
+   "description": "Dans la liste, touchez le nom de la personne.",
+   "video": "v/f704.mp4",
+   "affiche": "v/f704.webp"
+  },
+  {
+   "n": 705,
+   "role": "Détail · Le personnel",
+   "titre": "Le personnel : un code secret oublié",
+   "description": "Si une personne a oublié son code, touchez son nom.",
+   "video": "v/f705.mp4",
+   "affiche": "v/f705.webp"
+  },
+  {
+   "n": 706,
+   "role": "Détail · Le personnel",
+   "titre": "Le personnel : désactiver ou réactiver un compte",
+   "description": "Quand une personne quitte le commerce, touchez son nom, puis « Désactiver le compte ».",
+   "video": "v/f706.mp4",
+   "affiche": "v/f706.webp"
+  },
+  {
+   "n": 707,
+   "role": "Détail · L'équipe",
+   "titre": "L’équipe : ouvrir la messagerie",
+   "description": "En bas de l’écran, touchez l’onglet « Équipe ».",
+   "video": "v/f707.mp4",
+   "affiche": "v/f707.webp"
+  },
+  {
+   "n": 708,
+   "role": "Détail · L'équipe",
+   "titre": "L’équipe : écrire un message",
+   "description": "Pour parler à tout le monde, ouvrez « Tout le commerce ».",
+   "video": "v/f708.mp4",
+   "affiche": "v/f708.webp"
+  },
+  {
+   "n": 709,
+   "role": "Détail · L'équipe",
+   "titre": "L’équipe : supprimer ou signaler un message",
+   "description": "Gardez le doigt appuyé sur un message.",
+   "video": "v/f709.mp4",
+   "affiche": "v/f709.webp"
+  },
+  {
+   "n": 710,
+   "role": "Détail · L'équipe",
+   "titre": "L’équipe : les notifications",
+   "description": "Une pastille rouge indique les messages non lus.",
+   "video": "v/f710.mp4",
+   "affiche": "v/f710.webp"
+  },
+  {
+   "n": 711,
+   "role": "Détail · L'équipe",
+   "titre": "L’équipe : ce que le propriétaire peut régler",
+   "description": "En bas de la messagerie, le propriétaire voit sa partie.",
+   "video": "v/f711.mp4",
+   "affiche": "v/f711.webp"
+  },
+  {
+   "n": 712,
+   "role": "Détail · Les tâches",
+   "titre": "Les tâches : donner une tâche",
+   "description": "Quand vous avez du personnel au rôle « Autre », ou des chambres à louer, le tableau de bord propose « Tâches du personnel ».",
+   "video": "v/f712.mp4",
+   "affiche": "v/f712.webp"
+  },
+  {
+   "n": 713,
+   "role": "Détail · Les tâches",
+   "titre": "Les tâches : prendre et terminer sa tâche",
+   "description": "Votre écran « Mes tâches » montre ce que vous avez à faire.",
+   "video": "v/f713.mp4",
+   "affiche": "v/f713.webp"
+  },
+  {
+   "n": 714,
+   "role": "Détail · Les tâches",
+   "titre": "Les tâches : nettoyer une chambre",
+   "description": "Quand un client part, la chambre passe « à nettoyer », et vous êtes prévenu.",
+   "video": "v/f714.mp4",
+   "affiche": "v/f714.webp"
+  },
+  {
+   "n": 715,
+   "role": "Détail · Les tâches",
+   "titre": "Les tâches : les espaces et l’historique",
+   "description": "L’onglet « Espaces » montre chaque chambre : libre, occupée, à nettoyer ou en nettoyage.",
+   "video": "v/f715.mp4",
+   "affiche": "v/f715.webp"
+  },
+  {
+   "n": 716,
+   "role": "Détail · Les tâches",
+   "titre": "Les tâches : le résumé du jour",
+   "description": "Touchez l’onglet « Résumé du jour », puis choisissez aujourd’hui ou hier.",
+   "video": "v/f716.mp4",
+   "affiche": "v/f716.webp"
+  },
+  {
+   "n": 717,
+   "role": "Détail · Les avances",
+   "titre": "Les avances : donner une avance",
+   "description": "Sur le tableau de bord, touchez « Avances au personnel », puis « Nouvelle avance ».",
+   "video": "v/f717.mp4",
+   "affiche": "v/f717.webp"
+  },
+  {
+   "n": 718,
+   "role": "Détail · Les avances",
+   "titre": "Les avances : noter un remboursement",
+   "description": "La liste montre ce qui reste à récupérer. Touchez une avance.",
+   "video": "v/f718.mp4",
+   "affiche": "v/f718.webp"
+  },
+  {
+   "n": 719,
+   "role": "Détail · Les avances",
+   "titre": "Les avances : voir ses propres avances",
+   "description": "Ouvrez votre profil, puis touchez « Mes avances ».",
+   "video": "v/f719.mp4",
+   "affiche": "v/f719.webp"
+  },
+  {
+   "n": 720,
+   "role": "Détail · La paie",
+   "titre": "La paie : ajouter un employé",
+   "description": "Sur le tableau de bord, touchez « Paie du personnel », puis « Nouvel employé ».",
+   "video": "v/f720.mp4",
+   "affiche": "v/f720.webp"
+  },
+  {
+   "n": 721,
+   "role": "Détail · La paie",
+   "titre": "La paie : établir une fiche",
+   "description": "Touchez le nom de l’employé, puis « Établir une fiche de paie ».",
+   "video": "v/f721.mp4",
+   "affiche": "v/f721.webp"
+  },
+  {
+   "n": 722,
+   "role": "Détail · La paie",
+   "titre": "La paie : cotisations et impôt",
+   "description": "Mon Djê ne connaît aucun taux et ne calcule pas les cotisations.",
+   "video": "v/f722.mp4",
+   "affiche": "v/f722.webp"
+  },
+  {
+   "n": 723,
+   "role": "Détail · La paie",
+   "titre": "La paie : le travail à la pièce",
+   "description": "Ouvrez l’employé. Sous « Travail à la pièce », touchez « Noter un ouvrage ».",
+   "video": "v/f723.mp4",
+   "affiche": "v/f723.webp"
+  },
+  {
+   "n": 724,
+   "role": "Détail · La paie",
+   "titre": "La paie : envoyer la fiche",
+   "description": "Sous « Fiches émises », retrouvez la fiche.",
+   "video": "v/f724.mp4",
+   "affiche": "v/f724.webp"
+  },
+  {
+   "n": 725,
+   "role": "Détail · La paie",
+   "titre": "La paie : corriger une fiche",
+   "description": "Une fiche émise ne s’efface pas.",
+   "video": "v/f725.mp4",
+   "affiche": "v/f725.webp"
   }
  ]
 }
