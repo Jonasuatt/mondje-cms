@@ -1408,6 +1408,438 @@
    "description": "Où la trouver et ajouter des produits du catalogue.",
    "video": "v/f464.mp4",
    "affiche": "v/f464.webp"
+  },
+  {
+   "n": 501,
+   "role": "Détail · Vendre",
+   "titre": "Vendre : ouvrir une nouvelle vente",
+   "description": "Pour vendre, ouvrez l'onglet Vendre. Dans un commerce avec des tables, l'écran montre la liste des tables.",
+   "video": "v/f501.mp4",
+   "affiche": "v/f501.webp"
+  },
+  {
+   "n": 502,
+   "role": "Détail · Vendre",
+   "titre": "Vendre : choisir les produits",
+   "description": "Vous êtes dans une vente. Pour ajouter un produit, touchez-le.",
+   "video": "v/f502.mp4",
+   "affiche": "v/f502.webp"
+  },
+  {
+   "n": 503,
+   "role": "Détail · Vendre",
+   "titre": "Vendre : dire le produit avec le micro",
+   "description": "Vous pouvez aussi dire le produit au lieu de le chercher.",
+   "video": "v/f503.mp4",
+   "affiche": "v/f503.webp"
+  },
+  {
+   "n": 504,
+   "role": "Détail · Vendre",
+   "titre": "Vendre : changer une quantité ou retirer une ligne",
+   "description": "Avant d'envoyer la commande, vous pouvez la corriger.",
+   "video": "v/f504.mp4",
+   "affiche": "v/f504.webp"
+  },
+  {
+   "n": 505,
+   "role": "Détail · Vendre",
+   "titre": "Vendre : un produit « fini pour aujourd'hui »",
+   "description": "Quand un produit est fini, touchez la petite mention « Fini pour aujourd'hui ? » sous le produit.",
+   "video": "v/f505.mp4",
+   "affiche": "v/f505.webp"
+  },
+  {
+   "n": 506,
+   "role": "Détail · Vendre",
+   "titre": "Vendre : envoyer la commande",
+   "description": "Quand la commande est prête, touchez « Valider la commande ».",
+   "video": "v/f506.mp4",
+   "affiche": "v/f506.webp"
+  },
+  {
+   "n": 507,
+   "role": "Détail · Vendre",
+   "titre": "Vendre : encaisser en espèces",
+   "description": "Pour encaisser, touchez « Encaisser ». L'écran affiche le total « À payer ».",
+   "video": "v/f507.mp4",
+   "affiche": "v/f507.webp"
+  },
+  {
+   "n": 508,
+   "role": "Détail · Vendre",
+   "titre": "Vendre : encaisser par mobile money ou par qr",
+   "description": "Si le client paie par Mobile Money, choisissez le mode de paiement correspondant.",
+   "video": "v/f508.mp4",
+   "affiche": "v/f508.webp"
+  },
+  {
+   "n": 509,
+   "role": "Détail · Vendre",
+   "titre": "Vendre : acompte et crédit",
+   "description": "Si le client ne paie pas tout de suite, vous avez deux possibilités.",
+   "video": "v/f509.mp4",
+   "affiche": "v/f509.webp"
+  },
+  {
+   "n": 510,
+   "role": "Détail · Vendre",
+   "titre": "Vendre : demander l'annulation d'une vente",
+   "description": "Pour annuler une commande, touchez « Annuler cette vente ».",
+   "video": "v/f510.mp4",
+   "affiche": "v/f510.webp"
+  },
+  {
+   "n": 511,
+   "role": "Détail · Vendre",
+   "titre": "Vendre : le retour d'un produit",
+   "description": "Un client rend un produit déjà servi : touchez « Retour de produit ».",
+   "video": "v/f511.mp4",
+   "affiche": "v/f511.webp"
+  },
+  {
+   "n": 512,
+   "role": "Détail · La caisse",
+   "titre": "La caisse : ouvrir la caisse",
+   "description": "Chaque jour, commencez par ouvrir la caisse. Allez dans l'onglet Caisse.",
+   "video": "v/f512.mp4",
+   "affiche": "v/f512.webp"
+  },
+  {
+   "n": 513,
+   "role": "Détail · La caisse",
+   "titre": "La caisse : valider un encaissement en espèces",
+   "description": "Quand un vendeur a encaissé, la vente apparaît dans « Paiements à valider ».",
+   "video": "v/f513.mp4",
+   "affiche": "v/f513.webp"
+  },
+  {
+   "n": 514,
+   "role": "Détail · La caisse",
+   "titre": "La caisse : confirmer un paiement mobile money",
+   "description": "Pour un paiement Mobile Money, l'écran affiche « Confirmer le paiement ».",
+   "video": "v/f514.mp4",
+   "affiche": "v/f514.webp"
+  },
+  {
+   "n": 515,
+   "role": "Détail · La caisse",
+   "titre": "La caisse : accorder ou refuser un crédit",
+   "description": "Une vente à crédit arrive dans « Paiements à valider », marquée « Crédit ».",
+   "video": "v/f515.mp4",
+   "affiche": "v/f515.webp"
+  },
+  {
+   "n": 516,
+   "role": "Détail · La caisse",
+   "titre": "La caisse : les commandes à préparer et les sorties",
+   "description": "En haut de la caisse, « Commandes à préparer » montre ce qui attend, avec depuis combien de temps.",
+   "video": "v/f516.mp4",
+   "affiche": "v/f516.webp"
+  },
+  {
+   "n": 517,
+   "role": "Détail · La caisse",
+   "titre": "La caisse : annulations et retours à valider",
+   "description": "Les demandes des vendeurs arrivent dans « Annulations demandées ».",
+   "video": "v/f517.mp4",
+   "affiche": "v/f517.webp"
+  },
+  {
+   "n": 518,
+   "role": "Détail · La caisse",
+   "titre": "La caisse : envoyer la quittance ou la facture",
+   "description": "Après la validation, la facture est prête. Touchez « Envoyer la facture (PDF) » ou, pour un simple paiement, « Envoyer la quittance (PDF) ».",
+   "video": "v/f518.mp4",
+   "affiche": "v/f518.webp"
+  },
+  {
+   "n": 519,
+   "role": "Détail · La caisse",
+   "titre": "La caisse : fermer la caisse le soir",
+   "description": "Chaque soir, fermez la caisse. Touchez « Fermer la caisse ».",
+   "video": "v/f519.mp4",
+   "affiche": "v/f519.webp"
+  },
+  {
+   "n": 520,
+   "role": "Détail · Le stock et la carte",
+   "titre": "Le stock : la liste et le stock bas",
+   "description": "Ouvrez le module Stock : vous y voyez tous vos produits, rangés par rubrique.",
+   "video": "v/f520.mp4",
+   "affiche": "v/f520.webp"
+  },
+  {
+   "n": 521,
+   "role": "Détail · Le stock et la carte",
+   "titre": "Le stock : recevoir une livraison",
+   "description": "Une livraison arrive : dans Stock, touchez le produit livré.",
+   "video": "v/f521.mp4",
+   "affiche": "v/f521.webp"
+  },
+  {
+   "n": 522,
+   "role": "Détail · Le stock et la carte",
+   "titre": "Le stock : le bon d'achat plusieurs produits d'une facture",
+   "description": "Vous avez une facture de fournisseur avec plusieurs produits : touchez « Bon d'achat : plusieurs produits d'une facture ».",
+   "video": "v/f522.mp4",
+   "affiche": "v/f522.webp"
+  },
+  {
+   "n": 523,
+   "role": "Détail · Le stock et la carte",
+   "titre": "L'inventaire : compter son stock",
+   "description": "L'inventaire sert à compter ce qu'il y a vraiment en rayon.",
+   "video": "v/f523.mp4",
+   "affiche": "v/f523.webp"
+  },
+  {
+   "n": 524,
+   "role": "Détail · Le stock et la carte",
+   "titre": "L'inventaire : voir les écarts et régulariser",
+   "description": "Le comptage terminé, le propriétaire ou le gérant compare avec le stock calculé.",
+   "video": "v/f524.mp4",
+   "affiche": "v/f524.webp"
+  },
+  {
+   "n": 525,
+   "role": "Détail · Le stock et la carte",
+   "titre": "La carte : ajouter des produits depuis le catalogue",
+   "description": "Dans Stock, touchez « Carte et stock : prix, produits, rubriques ».",
+   "video": "v/f525.mp4",
+   "affiche": "v/f525.webp"
+  },
+  {
+   "n": 526,
+   "role": "Détail · Le stock et la carte",
+   "titre": "La carte : créer un produit absent du catalogue",
+   "description": "Votre produit n'est pas au catalogue : touchez « Nouveau produit (absent du catalogue) ».",
+   "video": "v/f526.mp4",
+   "affiche": "v/f526.webp"
+  },
+  {
+   "n": 527,
+   "role": "Détail · Le stock et la carte",
+   "titre": "La carte : le prix de vente le prix d'achat et la marge",
+   "description": "Touchez un produit de la carte pour le modifier.",
+   "video": "v/f527.mp4",
+   "affiche": "v/f527.webp"
+  },
+  {
+   "n": 528,
+   "role": "Détail · Le stock et la carte",
+   "titre": "La carte : le seuil d'alerte retirer ou remettre un produit",
+   "description": "Pour chaque produit, indiquez « Alerte quand le stock descend à » : le nombre à partir duquel il passe en rouge.",
+   "video": "v/f528.mp4",
+   "affiche": "v/f528.webp"
+  },
+  {
+   "n": 529,
+   "role": "Détail · Le stock et la carte",
+   "titre": "La carte : importer ses produits depuis excel",
+   "description": "Vous avez beaucoup de produits : touchez « Importer ma liste de produits (fichier Excel/CSV) ».",
+   "video": "v/f529.mp4",
+   "affiche": "v/f529.webp"
+  },
+  {
+   "n": 601,
+   "role": "Détail · Le tableau de bord",
+   "titre": "Le tableau de bord : les chiffres du jour",
+   "description": "En haut du tableau de bord, les chiffres importants sont déjà là.",
+   "video": "v/f601.mp4",
+   "affiche": "v/f601.webp"
+  },
+  {
+   "n": 602,
+   "role": "Détail · Le tableau de bord",
+   "titre": "Le tableau de bord : les écarts et les alertes",
+   "description": "Quand quelque chose ne tombe pas juste, le tableau de bord le montre.",
+   "video": "v/f602.mp4",
+   "affiche": "v/f602.webp"
+  },
+  {
+   "n": 603,
+   "role": "Détail · Le tableau de bord",
+   "titre": "Le propriétaire confirme la remise de la caisse",
+   "description": "Quand la caisse vous remet l'argent, une carte apparaît : « Remise de la caisse à confirmer ».",
+   "video": "v/f603.mp4",
+   "affiche": "v/f603.webp"
+  },
+  {
+   "n": 604,
+   "role": "Détail · Le tableau de bord",
+   "titre": "Le gérant remet l'argent au propriétaire",
+   "description": "Le gérant voit sur son tableau de bord les espèces qu'il a reçues des caisses, et ce qu'il tient encore.",
+   "video": "v/f604.mp4",
+   "affiche": "v/f604.webp"
+  },
+  {
+   "n": 605,
+   "role": "Détail · Activité du jour",
+   "titre": "Activité du jour : le fil des opérations",
+   "description": "Sur le tableau de bord, touchez « Activité du jour ».",
+   "video": "v/f605.mp4",
+   "affiche": "v/f605.webp"
+  },
+  {
+   "n": 606,
+   "role": "Détail · Activité du jour",
+   "titre": "Activité du jour : les commandes en cours",
+   "description": "Touchez l'onglet « En cours ». Vous voyez toutes les commandes ouvertes du commerce, pas seulement les vôtres.",
+   "video": "v/f606.mp4",
+   "affiche": "v/f606.webp"
+  },
+  {
+   "n": 607,
+   "role": "Détail · Activité du jour",
+   "titre": "Activité du jour : les sorties de stock",
+   "description": "Touchez l'onglet « Sorties de stock ». Vous voyez tout ce qui est sorti du stock aujourd'hui.",
+   "video": "v/f607.mp4",
+   "affiche": "v/f607.webp"
+  },
+  {
+   "n": 608,
+   "role": "Détail · Les dépenses",
+   "titre": "Les dépenses : noter une dépense",
+   "description": "Sur le tableau de bord, touchez « Dépenses », puis « Noter une dépense ».",
+   "video": "v/f608.mp4",
+   "affiche": "v/f608.webp"
+  },
+  {
+   "n": 609,
+   "role": "Détail · Les dépenses",
+   "titre": "Les dépenses : un salaire pour une personne",
+   "description": "Touchez « Noter une dépense », puis « Salaires » ou « Acompte sur salaire ».",
+   "video": "v/f609.mp4",
+   "affiche": "v/f609.webp"
+  },
+  {
+   "n": 610,
+   "role": "Détail · Les dépenses",
+   "titre": "Les dépenses : les dépenses de chaque mois",
+   "description": "Pour un loyer ou un abonnement, touchez « Chaque mois » en notant la dépense.",
+   "video": "v/f610.mp4",
+   "affiche": "v/f610.webp"
+  },
+  {
+   "n": 611,
+   "role": "Détail · Les dépenses",
+   "titre": "Les dépenses : fixer un budget",
+   "description": "Sous « Budgets du mois », touchez « Fixer un budget ».",
+   "video": "v/f611.mp4",
+   "affiche": "v/f611.webp"
+  },
+  {
+   "n": 612,
+   "role": "Détail · Les dépenses",
+   "titre": "Les dépenses : le résultat du mois",
+   "description": "En haut, choisissez « Ce mois » ou l'un des deux mois d'avant.",
+   "video": "v/f612.mp4",
+   "affiche": "v/f612.webp"
+  },
+  {
+   "n": 613,
+   "role": "Détail · Les dépenses",
+   "titre": "Les dépenses : le seuil de rentabilité",
+   "description": "Le « Seuil de rentabilité » dit combien vendre pour ne pas perdre d'argent.",
+   "video": "v/f613.mp4",
+   "affiche": "v/f613.webp"
+  },
+  {
+   "n": 614,
+   "role": "Détail · Les dépenses",
+   "titre": "Les dépenses : annuler une erreur",
+   "description": "Une dépense notée ne se modifie pas. Dans « Le cahier », touchez « Annuler cette dépense » sous la ligne fausse.",
+   "video": "v/f614.mp4",
+   "affiche": "v/f614.webp"
+  },
+  {
+   "n": 615,
+   "role": "Détail · Mon rapport",
+   "titre": "Mon rapport : l'ouvrir et choisir la période",
+   "description": "Sur le tableau de bord, touchez « Mon rapport ».",
+   "video": "v/f615.mp4",
+   "affiche": "v/f615.webp"
+  },
+  {
+   "n": 616,
+   "role": "Détail · Mon rapport",
+   "titre": "Mon rapport : ce qu'il vous reste",
+   "description": "La carte « Ce qu'il te reste » part de vos ventes.",
+   "video": "v/f616.mp4",
+   "affiche": "v/f616.webp"
+  },
+  {
+   "n": 617,
+   "role": "Détail · Mon rapport",
+   "titre": "Mon rapport : l'argent disponible et ce que vous devez",
+   "description": "La carte « Trésorerie disponible » montre l'argent que vous avez, et combien de jours de charges il couvre.",
+   "video": "v/f617.mp4",
+   "affiche": "v/f617.webp"
+  },
+  {
+   "n": 618,
+   "role": "Détail · Mon rapport",
+   "titre": "Mon rapport : ce qu'il faut faire",
+   "description": "La partie « Ce qu'il faut faire » rassemble les conseils.",
+   "video": "v/f618.mp4",
+   "affiche": "v/f618.webp"
+  },
+  {
+   "n": 619,
+   "role": "Détail · Mon rapport",
+   "titre": "Mon rapport : ce qui se vend ce qui manque",
+   "description": "« Ce qui se vend » classe vos meilleurs produits, avec la quantité, le montant et la marge quand le prix d'achat est connu.",
+   "video": "v/f619.mp4",
+   "affiche": "v/f619.webp"
+  },
+  {
+   "n": 620,
+   "role": "Détail · Mon rapport",
+   "titre": "Mon rapport : l'analyse approfondie",
+   "description": "Plus bas, vous trouvez « Analyse approfondie ».",
+   "video": "v/f620.mp4",
+   "affiche": "v/f620.webp"
+  },
+  {
+   "n": 621,
+   "role": "Détail · La trésorerie",
+   "titre": "La trésorerie : compter son argent",
+   "description": "Sur le tableau de bord, touchez « Trésorerie ».",
+   "video": "v/f621.mp4",
+   "affiche": "v/f621.webp"
+  },
+  {
+   "n": 622,
+   "role": "Détail · La trésorerie",
+   "titre": "La trésorerie : lire le solde disponible",
+   "description": "En haut, « Disponible » donne le total de votre argent.",
+   "video": "v/f622.mp4",
+   "affiche": "v/f622.webp"
+  },
+  {
+   "n": 623,
+   "role": "Détail · La trésorerie",
+   "titre": "La trésorerie : ce qui viendra et ce qui part",
+   "description": "La partie « Ce qui viendra, et ce qui part » part de ce que vous avez en main.",
+   "video": "v/f623.mp4",
+   "affiche": "v/f623.webp"
+  },
+  {
+   "n": 624,
+   "role": "Détail · La trésorerie",
+   "titre": "La trésorerie : déplacer de l'argent",
+   "description": "Quand vous portez l'argent à la banque, touchez « Déplacer de l'argent ».",
+   "video": "v/f624.mp4",
+   "affiche": "v/f624.webp"
+  },
+  {
+   "n": 625,
+   "role": "Détail · La trésorerie",
+   "titre": "La trésorerie : mon apport et ce que je prends",
+   "description": "Quand vous mettez votre propre argent dans le commerce, touchez « Déplacer de l'argent ».",
+   "video": "v/f625.mp4",
+   "affiche": "v/f625.webp"
   }
  ]
 }
