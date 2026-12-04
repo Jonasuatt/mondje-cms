@@ -2040,6 +2040,94 @@
    "description": "Une fiche émise ne s’efface pas.",
    "video": "v/f725.mp4",
    "affiche": "v/f725.webp"
+  },
+  {
+   "n": 801,
+   "role": "Détail · Les fournisseurs",
+   "titre": "Les fournisseurs : voir ce que je dois",
+   "description": "Sur le tableau de bord, touchez « Fournisseurs ». Il faut une connexion internet.",
+   "video": "v/f801.mp4",
+   "affiche": "v/f801.webp"
+  },
+  {
+   "n": 802,
+   "role": "Détail · Les fournisseurs",
+   "titre": "Les fournisseurs : ajouter un fournisseur",
+   "description": "En bas de la liste, touchez « Nouveau fournisseur ».",
+   "video": "v/f802.mp4",
+   "affiche": "v/f802.webp"
+  },
+  {
+   "n": 803,
+   "role": "Détail · Les fournisseurs",
+   "titre": "Les fournisseurs : livraison payée, acompte ou à crédit",
+   "description": "En saisissant une livraison reçue, choisissez le fournisseur et indiquez le prix payé.",
+   "video": "v/f803.mp4",
+   "affiche": "v/f803.webp"
+  },
+  {
+   "n": 804,
+   "role": "Détail · Les fournisseurs",
+   "titre": "Les fournisseurs : les frais d’une livraison",
+   "description": "Sous la livraison, vous pouvez noter ses frais : transport, dédouanement, commission, livraison ou autre.",
+   "video": "v/f804.mp4",
+   "affiche": "v/f804.webp"
+  },
+  {
+   "n": 805,
+   "role": "Détail · Les fournisseurs",
+   "titre": "Les fournisseurs : régler une dette",
+   "description": "Dans la liste, touchez le fournisseur.",
+   "video": "v/f805.mp4",
+   "affiche": "v/f805.webp"
+  },
+  {
+   "n": 806,
+   "role": "Détail · Les fournisseurs",
+   "titre": "Les fournisseurs : le relevé, appeler, annuler un règlement",
+   "description": "La fiche du fournisseur permet de l’appeler ou de lui écrire sur WhatsApp.",
+   "video": "v/f806.mp4",
+   "affiche": "v/f806.webp"
+  },
+  {
+   "n": 807,
+   "role": "Détail · Les livraisons",
+   "titre": "Les livraisons : créer une livraison",
+   "description": "Touchez « Livraisons » : sur le tableau de bord, ou en haut de l’écran de vente.",
+   "video": "v/f807.mp4",
+   "affiche": "v/f807.webp"
+  },
+  {
+   "n": 808,
+   "role": "Détail · Les livraisons",
+   "titre": "Les livraisons : partir et prévenir le client",
+   "description": "Dans « À livrer », vérifiez la commande et le montant.",
+   "video": "v/f808.mp4",
+   "affiche": "v/f808.webp"
+  },
+  {
+   "n": 810,
+   "role": "Détail · Les livraisons",
+   "titre": "Les livraisons : un échec ou une annulation",
+   "description": "Si le client est absent ou injoignable, touchez « Impossible de livrer » et choisissez la raison.",
+   "video": "v/f810.mp4",
+   "affiche": "v/f810.webp"
+  },
+  {
+   "n": 814,
+   "role": "Détail · À écouler",
+   "titre": "À écouler : noter la date limite",
+   "description": "En saisissant une livraison reçue, descendez jusqu’à « Date limite ».",
+   "video": "v/f814.mp4",
+   "affiche": "v/f814.webp"
+  },
+  {
+   "n": 815,
+   "role": "Détail · À écouler",
+   "titre": "À écouler : vendre d’abord ce qui périme",
+   "description": "Quand des produits datés sont en stock, le tableau de bord affiche « À écouler ».",
+   "video": "v/f815.mp4",
+   "affiche": "v/f815.webp"
   }
  ]
 }
