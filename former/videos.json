@@ -2128,6 +2128,38 @@
    "description": "Quand des produits datés sont en stock, le tableau de bord affiche « À écouler ».",
    "video": "v/f815.mp4",
    "affiche": "v/f815.webp"
+  },
+  {
+   "n": 817,
+   "role": "Détail · Les clients",
+   "titre": "Les clients : demander son accord",
+   "description": "À l’encaissement, saisissez le numéro du client et demandez-lui s’il veut recevoir la page de votre commerce. Il faut une connexion internet.",
+   "video": "v/f817.mp4",
+   "affiche": "v/f817.webp"
+  },
+  {
+   "n": 818,
+   "role": "Détail · Les clients",
+   "titre": "Les clients : la liste",
+   "description": "Touchez « Clients ». En haut, vous voyez combien de clients ont accepté, et combien sont à contacter.",
+   "video": "v/f818.mp4",
+   "affiche": "v/f818.webp"
+  },
+  {
+   "n": 819,
+   "role": "Détail · Les clients",
+   "titre": "Les clients : ajouter un client",
+   "description": "Un client vous demande votre page sans avoir payé ? Touchez « Ajouter un client qui veut la page ».",
+   "video": "v/f819.mp4",
+   "affiche": "v/f819.webp"
+  },
+  {
+   "n": 820,
+   "role": "Détail · Les clients",
+   "titre": "Les clients : envoyer la page",
+   "description": "Touchez « Envoyer la page au suivant ». WhatsApp s’ouvre avec le message prêt : relisez-le, puis envoyez-le vous-même.",
+   "video": "v/f820.mp4",
+   "affiche": "v/f820.webp"
   }
  ]
 }
