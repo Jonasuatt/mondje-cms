@@ -2106,6 +2106,14 @@
    "affiche": "v/f808.webp"
   },
   {
+   "n": 809,
+   "role": "Détail · Les livraisons",
+   "titre": "Les livraisons : encaisser et livrer",
+   "description": "Chez le client, touchez « Encaisser » et notez ce qu’il paie.",
+   "video": "v/f809.mp4",
+   "affiche": "v/f809.webp"
+  },
+  {
    "n": 810,
    "role": "Détail · Les livraisons",
    "titre": "Les livraisons : un échec ou une annulation",
@@ -2128,6 +2136,14 @@
    "description": "Quand des produits datés sont en stock, le tableau de bord affiche « À écouler ».",
    "video": "v/f815.mp4",
    "affiche": "v/f815.webp"
+  },
+  {
+   "n": 816,
+   "role": "Détail · À écouler",
+   "titre": "À écouler : retirer un produit périmé",
+   "description": "Pour un produit déjà périmé, touchez « Retirer du stock ».",
+   "video": "v/f816.mp4",
+   "affiche": "v/f816.webp"
   },
   {
    "n": 817,
@@ -2160,6 +2176,14 @@
    "description": "Touchez « Envoyer la page au suivant ». WhatsApp s’ouvre avec le message prêt : relisez-le, puis envoyez-le vous-même.",
    "video": "v/f820.mp4",
    "affiche": "v/f820.webp"
+  },
+  {
+   "n": 821,
+   "role": "Détail · Les clients",
+   "titre": "Les clients : un client qui ne veut plus recevoir",
+   "description": "Si un client répond « STOP », touchez « Retirer » sur sa fiche.",
+   "video": "v/f821.mp4",
+   "affiche": "v/f821.webp"
   }
  ]
 }
