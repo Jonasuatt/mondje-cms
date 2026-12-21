@@ -1042,6 +1042,14 @@
    "affiche": "v/f418.webp"
   },
   {
+   "n": 465,
+   "role": "Le tableau de bord · L’argent du commerce",
+   "titre": "Le relevé d'activité : prouver ce que vous gagnez",
+   "description": "Prouver ce que vous gagnez.",
+   "video": "v/f465.mp4",
+   "affiche": "v/f465.webp"
+  },
+  {
    "n": 419,
    "role": "Le tableau de bord · Le stock et la carte",
    "titre": "Mes activités : choisir ce que fait votre commerce",
@@ -1216,6 +1224,22 @@
    "description": "Valider refuser marquer reçue.",
    "video": "v/f440.mp4",
    "affiche": "v/f440.webp"
+  },
+  {
+   "n": 466,
+   "role": "Le tableau de bord · Selon votre activité",
+   "titre": "Les livraisons : de la commande à l'argent encaissé",
+   "description": "De la commande à l'argent encaissé.",
+   "video": "v/f466.mp4",
+   "affiche": "v/f466.webp"
+  },
+  {
+   "n": 467,
+   "role": "Le tableau de bord · Selon votre activité",
+   "titre": "Les rendez-vous : l'agenda et le rappel au client",
+   "description": "L'agenda et le rappel au client.",
+   "video": "v/f467.mp4",
+   "affiche": "v/f467.webp"
   },
   {
    "n": 441,
