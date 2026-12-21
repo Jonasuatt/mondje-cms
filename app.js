@@ -204,6 +204,7 @@ const PAGES = {
   accueil: { titre: 'Tableau de bord', rendre: pageAccueil },
   dossiers: { titre: 'Demandes d’ouverture', rendre: pageDossiers },
   commerces: { titre: 'Commerces', rendre: pageCommerces },
+  comptesDemo: { titre: 'Compte DEMO', rendre: pageComptesDemo },
   abonnements: { titre: 'Abonnements', rendre: pageAbonnements },
   usage: { titre: 'Usage', rendre: pageUsage },
   catalogue: { titre: 'Catalogue', rendre: pageCatalogue },
@@ -506,13 +507,34 @@ function ficheDemande(d, doublon = false) {
 // Et le refus se lisait nulle part : l'erreur était jetée à la poubelle, la
 // liste s'affichait vide, et on cherchait une panne de données. Une requête
 // qui échoue doit le dire.
-async function pageCommerces() {
+// Une ligne de tableau pour un commerce (réutilisée par la page Commerces et par Compte DEMO).
+function ligneCommerce(c) {
+  return {
+    id: c.id,
+    classe: c.est_test ? 'compte-test' : 'compte-client',
+    cellules: [
+      `${esc(c.nom)}<div class="info">${esc(c.membre.find((m) => m.roles.includes('proprietaire') && m.actif)?.nom ?? '')}</div>`,
+      c.est_test ? '<span class="etiquette test">Compte de test</span>' : '<span class="etiquette ok">Compte client</span>',
+      `<code>${esc(c.code)}</code>`,
+      esc(TYPE_COMMERCE[c.type_commerce] ?? c.type_commerce),
+      esc(c.ville ?? '—'),
+      c.membre.filter((m) => m.actif).length,
+      c.actif ? '<span class="etiquette ok">Ouvert</span>' : '<span class="etiquette danger">Suspendu</span>',
+    ],
+  };
+}
+
+async function chargerCommerces() {
   const { data, error } = await bd.from('structure')
     .select('id, nom, code, type_commerce, taille_boutique, ville, commune, telephone, telephone_fixe, pays, devise, actif, est_test, formule, abonnement_actif_jusquau, cree_le, membre!membre_structure_id_fkey(id, nom, code_employe, roles, fonction, actif)')
     .order('nom');
   if (error) throw error;
-  // Les vrais clients d'abord (en vert), les comptes de test ensuite (en violet) : on ne confond plus un essai avec un client.
-  const commerces = (data ?? []).slice().sort((a, b) => Number(a.est_test) - Number(b.est_test) || a.nom.localeCompare(b.nom, 'fr'));
+  return data ?? [];
+}
+
+async function pageCommerces() {
+  // Les comptes DEMO et de test ont leur propre module (Compte DEMO) : ici, uniquement les vrais clients.
+  const commerces = (await chargerCommerces()).filter((c) => !c.est_test);
   const { data: rejetees } = await bd.from('demande_ouverture').select('*').eq('statut', 'refusee')
     .order('cree_le', { ascending: false }).limit(200);
   const refus = rejetees ?? [];
@@ -538,21 +560,9 @@ async function pageCommerces() {
   };
   const dessinerValides = () => {
     $('#listeCommerces').innerHTML = tableau(
-    ['Commerce', 'Compte', 'Code', 'Type', 'Ville', 'Comptes', 'État'],
-    commerces.map((c) => ({
-      id: c.id,
-      classe: c.est_test ? 'compte-test' : 'compte-client',
-      cellules: [
-        `${esc(c.nom)}<div class="info">${esc(c.membre.find((m) => m.roles.includes('proprietaire') && m.actif)?.nom ?? '')}</div>`,
-        c.est_test ? '<span class="etiquette test">Compte de test</span>' : '<span class="etiquette ok">Compte client</span>',
-        `<code>${esc(c.code)}</code>`,
-        esc(TYPE_COMMERCE[c.type_commerce] ?? c.type_commerce),
-        esc(c.ville ?? '—'),
-        c.membre.filter((m) => m.actif).length,
-        c.actif ? '<span class="etiquette ok">Ouvert</span>' : '<span class="etiquette danger">Suspendu</span>',
-      ],
-    })),
-    'Aucun commerce.'
+      ['Commerce', 'Compte', 'Code', 'Type', 'Ville', 'Comptes', 'État'],
+      commerces.map(ligneCommerce),
+      'Aucun commerce.'
     );
     brancherLignes((id) => ficheCommerce(commerces.find((c) => c.id === id)));
   };
@@ -571,6 +581,15 @@ async function pageCommerces() {
   $('#ongletValides').addEventListener('click', () => choisir(false));
   $('#ongletRejetes').addEventListener('click', () => choisir(true));
   choisir(false);
+}
+
+// Les comptes DEMO et de test, à part des vrais commerces : ceux qui servent aux essais, aux tournages et aux formations.
+async function pageComptesDemo() {
+  const commerces = (await chargerCommerces()).filter((c) => c.est_test).sort((a, b) => a.nom.localeCompare(b.nom, 'fr'));
+  $('#page').innerHTML = `
+    <p class="info">Comptes marqués « test » (créés pour les essais, les tournages et la formation) : jamais de vrai client ici.</p>
+    ${tableau(['Commerce', 'Compte', 'Code', 'Type', 'Ville', 'Comptes', 'État'], commerces.map(ligneCommerce), 'Aucun compte DEMO ou de test.')}`;
+  brancherLignes((id) => ficheCommerce(commerces.find((c) => c.id === id)));
 }
 
 // Un compte rejeté peut être validé si le commerce se justifie : la demande repasse « en attente » et suit le parcours normal
