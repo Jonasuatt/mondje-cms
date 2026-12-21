@@ -2184,6 +2184,166 @@
    "description": "Si un client répond « STOP », touchez « Retirer » sur sa fiche.",
    "video": "v/f821.mp4",
    "affiche": "v/f821.webp"
+  },
+  {
+   "n": 822,
+   "role": "Détail · Bilan",
+   "titre": "Bilan : choisir la période",
+   "description": "Sur le tableau de bord, touchez « Bilan : mois, trimestre, année », puis choisissez la période.",
+   "video": "v/f822.mp4",
+   "affiche": "v/f822.webp"
+  },
+  {
+   "n": 823,
+   "role": "Détail · Bilan",
+   "titre": "Bilan : lire le résultat et la trésorerie",
+   "description": "En haut, le résultat de la période ; en dessous, la trésorerie disponible et les dettes.",
+   "video": "v/f823.mp4",
+   "affiche": "v/f823.webp"
+  },
+  {
+   "n": 824,
+   "role": "Détail · Bilan",
+   "titre": "Bilan : l’envoyer au comptable ou à la banque",
+   "description": "Vérifiez la période, puis touchez « Partager en PDF » ou « Partager en Excel (CSV) ».",
+   "video": "v/f824.mp4",
+   "affiche": "v/f824.webp"
+  },
+  {
+   "n": 825,
+   "role": "Détail · Exporter mes données",
+   "titre": "Exporter mes données : le stock, les ardoises et les dettes",
+   "description": "Touchez « Exporter mes données » pour les fichiers Produits et stock, Ardoises en cours, Dettes fournisseurs.",
+   "video": "v/f825.mp4",
+   "affiche": "v/f825.webp"
+  },
+  {
+   "n": 826,
+   "role": "Détail · Exporter mes données",
+   "titre": "Exporter mes données : les ventes et les dépenses d’une période",
+   "description": "Choisissez la période, puis touchez « Ventes encaissées » ou « Dépenses ».",
+   "video": "v/f826.mp4",
+   "affiche": "v/f826.webp"
+  },
+  {
+   "n": 827,
+   "role": "Détail · Exporter mes données",
+   "titre": "Exporter mes données : ce que contiennent les fichiers",
+   "description": "Ces fichiers Excel contiennent des chiffres sensibles et parfois des noms de clients : ne les envoyez qu’à des personnes de confiance.",
+   "video": "v/f827.mp4",
+   "affiche": "v/f827.webp"
+  },
+  {
+   "n": 828,
+   "role": "Détail · Relevé d’activité",
+   "titre": "Relevé d’activité : à quoi il sert",
+   "description": "Le relevé montre vos ventes et dépenses notées, sans nom de client ni recommandation de crédit.",
+   "video": "v/f828.mp4",
+   "affiche": "v/f828.webp"
+  },
+  {
+   "n": 829,
+   "role": "Détail · Relevé d’activité",
+   "titre": "Relevé d’activité : l’établir",
+   "description": "Touchez « Relevé d’activité », choisissez la période et la durée de validité du lien.",
+   "video": "v/f829.mp4",
+   "affiche": "v/f829.webp"
+  },
+  {
+   "n": 830,
+   "role": "Détail · Relevé d’activité",
+   "titre": "Relevé d’activité : l’envoyer",
+   "description": "Touchez « Envoyer le lien » ou « Envoyer le PDF » ; l’institution le contrôle avec son code, sans compte.",
+   "video": "v/f830.mp4",
+   "affiche": "v/f830.webp"
+  },
+  {
+   "n": 831,
+   "role": "Détail · Relevé d’activité",
+   "titre": "Relevé d’activité : le suivre et le révoquer",
+   "description": "Dans « Relevés établis », renvoyez le lien ou touchez « Révoquer » pour couper l’accès.",
+   "video": "v/f831.mp4",
+   "affiche": "v/f831.webp"
+  },
+  {
+   "n": 832,
+   "role": "Détail · Tontines",
+   "titre": "Tontines : l’ouvrir",
+   "description": "Touchez « Tontines » puis « Nouvelle tontine », ajoutez les membres, puis « Ouvrir la tontine ».",
+   "video": "v/f832.mp4",
+   "affiche": "v/f832.webp"
+  },
+  {
+   "n": 833,
+   "role": "Détail · Tontines",
+   "titre": "Tontines : le trésorier et les téléphones",
+   "description": "Le propriétaire désigne un trésorier ; lui seul, le gérant et le propriétaire voient les téléphones.",
+   "video": "v/f833.mp4",
+   "affiche": "v/f833.webp"
+  },
+  {
+   "n": 834,
+   "role": "Détail · Tontines",
+   "titre": "Tontines : noter une cotisation",
+   "description": "Dans le tour, touchez « Noter sa cotisation » sous le nom du membre : la carte passe au vert.",
+   "video": "v/f834.mp4",
+   "affiche": "v/f834.webp"
+  },
+  {
+   "n": 835,
+   "role": "Détail · Tontines",
+   "titre": "Tontines : les retards et les rappels",
+   "description": "Un membre en retard apparaît en rouge ; touchez « Rappel WhatsApp » pour préparer le message.",
+   "video": "v/f835.mp4",
+   "affiche": "v/f835.webp"
+  },
+  {
+   "n": 836,
+   "role": "Détail · Tontines",
+   "titre": "Tontines : remettre le pot et corriger",
+   "description": "Touchez « J’ai remis » pour noter ce qui a été reçu, même partiel ; « Annuler cette remise » corrige une erreur.",
+   "video": "v/f836.mp4",
+   "affiche": "v/f836.webp"
+  },
+  {
+   "n": 837,
+   "role": "Détail · Tontines",
+   "titre": "Tontines : partager le carnet et la clore",
+   "description": "Touchez « Partager le carnet » ou « Message pour le groupe », puis « Clore la tontine » en fin de cycle.",
+   "video": "v/f837.mp4",
+   "affiche": "v/f837.webp"
+  },
+  {
+   "n": 838,
+   "role": "Détail · Objectifs et classement",
+   "titre": "Objectifs et classement : le lire",
+   "description": "Touchez « Objectifs et classement » : les employés sont classés selon ce qu’ils ont fait vendre ce mois-ci.",
+   "video": "v/f838.mp4",
+   "affiche": "v/f838.webp"
+  },
+  {
+   "n": 839,
+   "role": "Détail · Objectifs et classement",
+   "titre": "Objectifs et classement : fixer un objectif",
+   "description": "Touchez la carte d’un employé, écrivez le montant à viser, puis « Enregistrer ».",
+   "video": "v/f839.mp4",
+   "affiche": "v/f839.webp"
+  },
+  {
+   "n": 840,
+   "role": "Détail · Points de vente",
+   "titre": "Points de vente : les créer",
+   "description": "Touchez « Points de vente », écrivez le nom du point, puis « Ajouter » ; affectez-le ensuite sur la fiche de chaque employé.",
+   "video": "v/f840.mp4",
+   "affiche": "v/f840.webp"
+  },
+  {
+   "n": 841,
+   "role": "Détail · Points de vente",
+   "titre": "Points de vente : les comparer",
+   "description": "En bas de l’écran, choisissez le mois : vous voyez le total des ventes et des factures par point de vente.",
+   "video": "v/f841.mp4",
+   "affiche": "v/f841.webp"
   }
  ]
 }
