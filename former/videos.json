@@ -642,6 +642,22 @@
    "affiche": "v/f33.webp"
   },
   {
+   "n": 34,
+   "role": "Je vends",
+   "titre": "Payer en Money : photographier le reçu",
+   "description": "Le client montre son paiement Mobile Money ; le vendeur photographie le reçu avec l’appareil.",
+   "video": "v/f34.mp4",
+   "affiche": "v/f34.webp"
+  },
+  {
+   "n": 35,
+   "role": "Je tiens la caisse",
+   "titre": "Payer en Money : la caisse regarde le reçu photographié",
+   "description": "La caisse compare le reçu photographié au montant annoncé avant de confirmer.",
+   "video": "v/f35.mp4",
+   "affiche": "v/f35.webp"
+  },
+  {
    "n": 36,
    "role": "Pour tout le monde",
    "titre": "Dire le produit à voix haute",
