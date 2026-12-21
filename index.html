@@ -15,6 +15,10 @@
   <meta property="og:url" content="https://mondje.ci/" />
   <meta property="og:image" content="https://mondje.ci/logo-mondje.png" />
   <link rel="stylesheet" href="site.css" />
+  <style>
+    .video-presentation { max-width: 640px; margin: 28px auto 0; }
+    .video-presentation video { width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 18px; background: var(--nuit); box-shadow: 0 14px 40px rgba(14,27,46,.25); }
+  </style>
 </head>
 <body>
 
@@ -68,6 +72,31 @@
     </div>
   </div>
 </section>
+
+<!-- ============================================================================= VIDÉO DE PRÉSENTATION -->
+<section id="presentation-accueil" class="centre">
+  <div class="conteneur">
+    <span class="surtitre">En vidéo</span>
+    <h2>Mon Djê expliqué en quelques minutes</h2>
+    <div class="video-presentation">
+      <video id="v-accueil-presentation" controls preload="none" playsinline width="640" height="360" poster="presentation/v/complete-fr.webp" aria-label="Vidéo de présentation de Mon Djê"></video>
+    </div>
+    <p class="video-suite">
+      <a id="l-accueil-presentation" href="presentation/v/complete-fr-9x16.mp4">Version verticale (9:16), pour le téléphone et les réseaux sociaux</a>
+      · <a href="presentation/">Voir aussi la version courte</a>
+    </p>
+  </div>
+</section>
+<script>
+  // La vidéo suit la langue du site (français par défaut, anglais si le visiteur a choisi EN).
+  (function () {
+    var L = window.MONDJE_LANGUE === 'en' ? 'en' : 'fr';
+    var v = document.getElementById('v-accueil-presentation');
+    v.poster = 'presentation/v/complete-' + L + '.webp';
+    v.src = 'presentation/v/complete-' + L + '.mp4';
+    document.getElementById('l-accueil-presentation').href = 'presentation/v/complete-' + L + '-9x16.mp4';
+  })();
+</script>
 
 <!-- ======================================================================================== LE PROBLÈME -->
 <section id="probleme">
