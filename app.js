@@ -271,19 +271,35 @@ async function rafraichirPastilles() {
 // --- Tableau de bord -------------------------------------------------------
 
 async function pageAccueil() {
-  const [etats, recettes, commerces, usage] = await Promise.all([
+  const [etats, paiements, commerces, usage] = await Promise.all([
     bd.from('abonnement_etat').select('*').order('nom'),
-    bd.from('abonnement_recette').select('*').order('mois', { ascending: false }).limit(6),
-    bd.from('structure').select('id, nom, ville, type_commerce, actif'),
+    bd.from('abonnement_paiement').select('structure_id, montant, cree_le'),
+    bd.from('structure').select('id, nom, ville, type_commerce, actif, est_test'),
     bd.from('usage_commerce').select('*'),
   ]);
-  const silencieux = (usage.data ?? []).filter((l) => l.actif && [1, 2, 0].includes(etatUsage(l).rang));
-  const lignes = etats.data ?? [];
-  const ouverts = (commerces.data ?? []).filter((c) => c.actif);
+  // Un commerce de test n'est pas un client : on l'exclut de toutes les statistiques de l'équipe.
+  const idsReels = new Set((commerces.data ?? []).filter((c) => !c.est_test).map((c) => c.id));
+  const silencieux = (usage.data ?? [])
+    .filter((l) => idsReels.has(l.structure_id) && l.actif && [1, 2, 0].includes(etatUsage(l).rang));
+  const lignes = (etats.data ?? []).filter((l) => idsReels.has(l.structure_id));
+  const ouverts = (commerces.data ?? []).filter((c) => !c.est_test && c.actif);
   const aRelancer = lignes.filter((l) => l.etat === 'expire' || l.etat === 'jamais_paye');
   const attendu = lignes.filter((l) => l.actif).reduce((n, l) => n + (l.prix_mensuel ?? 0), 0);
+
+  // Recette par mois, calculée ici (et non via la vue abonnement_recette) pour pouvoir exclure les commerces de test.
+  const recettes = Object.entries((paiements.data ?? [])
+    .filter((p) => idsReels.has(p.structure_id))
+    .reduce((acc, p) => {
+      const mois = p.cree_le.slice(0, 7);
+      const r = (acc[mois] ??= { mois, total: 0, nb_paiements: 0, commerces: new Set() });
+      r.total += p.montant; r.nb_paiements++; r.commerces.add(p.structure_id);
+      return acc;
+    }, {}))
+    .map(([, r]) => ({ mois: r.mois, total: r.total, nb_paiements: r.nb_paiements, nb_commerces: r.commerces.size }))
+    .sort((a, b) => b.mois.localeCompare(a.mois))
+    .slice(0, 6);
   const moisCourant = new Date().toISOString().slice(0, 7);
-  const recetteDuMois = (recettes.data ?? []).find((r) => r.mois === moisCourant)?.total ?? 0;
+  const recetteDuMois = recettes.find((r) => r.mois === moisCourant)?.total ?? 0;
 
   const parType = compter(ouverts, (c) => TYPE_COMMERCE[c.type_commerce] ?? c.type_commerce);
   const parVille = compter(ouverts, (c) => (c.ville ?? 'Ville non renseignée').trim());
@@ -336,7 +352,7 @@ async function pageAccueil() {
     </div>
 
     <h2 style="margin-top:24px">Recette encaissée</h2>
-    ${(recettes.data ?? []).map((r) => `
+    ${recettes.map((r) => `
       <div class="carte">
         <div class="rangee">
           <span class="nom">${esc(r.mois)}</span>
@@ -850,8 +866,13 @@ const avecSecondes = (iso) => {
 };
 
 async function pageAbonnements() {
-  const { data } = await bd.from('abonnement_etat').select('*').order('nom');
-  const lignes = data ?? [];
+  const [{ data }, { data: structures }] = await Promise.all([
+    bd.from('abonnement_etat').select('*').order('nom'),
+    bd.from('structure').select('id, est_test'),
+  ]);
+  const idsReels = new Set((structures ?? []).filter((s) => !s.est_test).map((s) => s.id));
+  // Les comptes DEMO et de test n'étant pas des abonnés, on ne les compte pas ici (voir le module Compte DEMO).
+  const lignes = (data ?? []).filter((l) => idsReels.has(l.structure_id));
   // Les commerces qui disent avoir payé avec le QR Wave de Mon Djê : rien n'est prolongé tant que l'équipe n'a pas retrouvé le paiement dans le compte Wave.
   const { data: dec, error: errDec } = await bd.from('abonnement_declaration')
     .select('*, structure (nom)').eq('statut', 'declaree').order('declare_le');
@@ -978,9 +999,11 @@ function etatUsage(l) {
 
 async function pageUsage() {
   const { data } = await bd.from('usage_commerce').select('*');
-  const { data: monnaies } = await bd.from('structure').select('id, devise');
-  const deviseDe = new Map((monnaies ?? []).map((s) => [s.id, s.devise]));
-  const lignes = (data ?? []).map((l) => ({ ...l, etat: etatUsage(l) }))
+  const { data: structures } = await bd.from('structure').select('id, devise, est_test');
+  const deviseDe = new Map((structures ?? []).map((s) => [s.id, s.devise]));
+  const idsReels = new Set((structures ?? []).filter((s) => !s.est_test).map((s) => s.id));
+  // Les comptes DEMO et de test n'ont pas leur place dans les statistiques d'usage des vrais commerces.
+  const lignes = (data ?? []).filter((l) => idsReels.has(l.structure_id)).map((l) => ({ ...l, etat: etatUsage(l) }))
     .sort((a, b) => a.etat.rang - b.etat.rang || (b.ventes_30j - a.ventes_30j));
 
   $('#page').innerHTML = tableau(
